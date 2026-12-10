@@ -4,6 +4,10 @@
 
 CompBar скрывает значки приложений и системных меню в строке меню macOS, запоминает раскладку и открывает скрытые меню через поиск. Работает на **macOS 27 и новее, Apple silicon**.
 
+| Поиск по меню | Системные значки |
+| --- | --- |
+| [![Поиск по меню приложений](docs/screenshots/search.png)](docs/screenshots/search.png) | [![Настройка системных значков](docs/screenshots/system.png)](docs/screenshots/system.png) |
+
 ## Установка
 
 1. Скачайте `CompBar-0.0.1-macos-arm64.zip` из [GitHub Releases](https://github.com/ThePigeonKing/CompBar/releases), распакуйте и перенесите `CompBar.app` в **«Программы»**.

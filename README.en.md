@@ -4,6 +4,10 @@
 
 CompBar hides app and system icons in the macOS menu bar, saves your layout, and lets you search for hidden menus. Requires **macOS 27 or later on Apple silicon**. The app interface is in Russian.
 
+| App menu search | System icons |
+| --- | --- |
+| [![Searching app menus](docs/screenshots/search.png)](docs/screenshots/search.png) | [![Managing system icons](docs/screenshots/system.png)](docs/screenshots/system.png) |
+
 ## Install
 
 1. Download `CompBar-0.0.1-macos-arm64.zip` from [GitHub Releases](https://github.com/ThePigeonKing/CompBar/releases), unzip it, and move `CompBar.app` to **Applications**.
